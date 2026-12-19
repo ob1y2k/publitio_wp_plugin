@@ -99,7 +99,9 @@ jQuery(document).ready(function($) {
      */
     window.addEventListener('message', function(event) {
         // Verify the message is from a trusted Publitio domain
-        if (~event.origin.indexOf('https://publit.io') || 
+        if (~event.origin.indexOf('https://publito.com') || 
+            ~event.origin.indexOf('https://dev.publito.com') || 
+            ~event.origin.indexOf('https://publit.io') || 
             ~event.origin.indexOf('https://dashboard.publit.io') || 
             ~event.origin.indexOf('https://dev-dash.publit.io') || 
             ~event.origin.indexOf('http://localhost') || 
@@ -180,7 +182,7 @@ jQuery(document).ready(function($) {
         }
         
         // Close ThickBox after receiving a message from Publitio
-        if (event.origin.indexOf('publit.io') !== -1 || event.origin.indexOf('localhost') !== -1) {
+        if (event.origin.indexOf('publito.com') !== -1 || event.origin.indexOf('publit.io') !== -1 || event.origin.indexOf('localhost') !== -1) {
             setTimeout(function() {
                 // Check if ThickBox is in the Elementor preview iframe
                 if (typeof elementor !== 'undefined' && elementor.$previewContents) {
